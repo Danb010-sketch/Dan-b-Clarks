@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Family & Parenting Gamified Task Manager - Build daily routines, reduce screen time, and strengthen family engagement">
+    <title>FamilyTask - Gamified Family Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-icon">🎯</span>
+                    <span class="logo-text">FamilyTask</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#schools">For Schools</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#" class="btn btn-outline" id="signInBtn">Sign In</a></li>
+                    <li><a href="#" class="btn btn-primary" id="signUpBtn">Get Started</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Build Better Family Routines<br>
+                        <span class="gradient-text">One Task at a Time</span>
+                    </h1>
+                    <p class="hero-description">
+                        Transform daily chores into fun adventures. Help your family build healthy habits, 
+                        reduce screen time, and create lasting memories together.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary btn-large">
+                            <span>Download for iOS</span>
+                            <span class="btn-icon">📱</span>
+                        </a>
+                        <a href="#" class="btn btn-secondary btn-large">
+                            <span>Download for Android</span>
+                            <span class="btn-icon">🤖</span>
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">10K+</div>
+                            <div class="stat-label">Happy Families</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">50K+</div>
+                            <div class="stat-label">Tasks Completed</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">4.8★</div>
+                            <div class="stat-label">App Rating</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="app-preview">
+                                <div class="app-header">FamilyTask</div>
+                                <div class="task-card">
+                                    <div class="task-icon">🧹</div>
+                                    <div class="task-info">
+                                        <div class="task-title">Clean Your Room</div>
+                                        <div class="task-xp">+50 XP</div>
+                                    </div>
+                                    <div class="task-check">✓</div>
+                                </div>
+                                <div class="task-card">
+                                    <div class="task-icon">📚</div>
+                                    <div class="task-info">
+                                        <div class="task-title">Read for 20 min</div>
+                                        <div class="task-xp">+75 XP</div>
+                                    </div>
+                                    <div class="task-check">✓</div>
+                                </div>
+                                <div class="streak-badge">🔥 7 Day Streak!</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Everything Your Family Needs</h2>
+                <p class="section-description">Powerful features designed to make family life easier and more fun</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-feature="gamified">
+                    <div class="feature-icon">🎮</div>
+                    <h3 class="feature-title">Gamified Tasks</h3>
+                    <p class="feature-description">Turn chores into quests with XP, badges, and rewards that keep kids motivated</p>
+                </div>
+                <div class="feature-card" data-feature="routines">
+                    <div class="feature-icon">📅</div>
+                    <h3 class="feature-title">Daily Routines</h3>
+                    <p class="feature-description">Build consistent habits with customizable routines for morning, afternoon, and evening</p>
+                </div>
+                <div class="feature-card" data-feature="screentime">
+                    <div class="feature-icon">⏱️</div>
+                    <h3 class="feature-title">Screen Time Control</h3>
+                    <p class="feature-description">Reduce device usage with engaging challenges and screen-free activities</p>
+                </div>
+                <div class="feature-card" data-feature="engagement">
+                    <div class="feature-icon">👨‍👩‍👧‍👦</div>
+                    <h3 class="feature-title">Family Engagement</h3>
+                    <p class="feature-description">Strengthen bonds with shared goals, family challenges, and celebration moments</p>
+                </div>
+                <div class="feature-card" data-feature="tracking">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Progress Tracking</h3>
+                    <p class="feature-description">Visualize achievements with detailed analytics and progress reports</p>
+                </div>
+                <div class="feature-card" data-feature="reminders">
+                    <div class="feature-icon">🔔</div>
+                    <h3 class="feature-title">Smart Reminders</h3>
+                    <p class="feature-description">Never miss a task with intelligent notifications and calendar integration</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-description">Get started in three simple steps</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Create Your Family</h3>
+                    <p class="step-description">Set up profiles for each family member and customize their experience</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Build Routines</h3>
+                    <p class="step-description">Add tasks, set rewards, and create daily routines that work for your family</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Start Playing</h3>
+                    <p class="step-description">Watch your family complete tasks, earn rewards, and build lasting habits together</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Simple, Transparent Pricing</h2>
+                <p class="section-description">Choose the plan that works best for your family</p>
+            </div>
+            <div class="pricing-selector">
+                <label>Select Duration:</label>
+                <select id="pricingDuration" class="pricing-duration-select">
+                    <option value="1">Monthly</option>
+                    <option value="3">3 Months (Save 10%)</option>
+                    <option value="6">6 Months (Save 20%)</option>
+                    <option value="12">12 Months (Save 30%)</option>
+                    <option value="120">10 Years (Save 50%)</option>
+                </select>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card" data-plan="basic" data-monthly="5.50">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Basic</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount" id="basicPrice">$5.50</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <div class="price-total" id="basicTotal">Total: $5.50</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Up to 3 family members</li>
+                        <li>✓ Basic task management</li>
+                        <li>✓ Simple gamification</li>
+                        <li>✓ Progress tracking</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block select-plan-btn" data-plan="basic">Get Started</a>
+                </div>
+                <div class="pricing-card featured" data-plan="premium" data-monthly="12.50">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Premium</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount" id="premiumPrice">$12.50</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <div class="price-total" id="premiumTotal">Total: $12.50</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Unlimited family members</li>
+                        <li>✓ Advanced task management</li>
+                        <li>✓ Full gamification features</li>
+                        <li>✓ Screen time controls</li>
+                        <li>✓ Family challenges</li>
+                        <li>✓ Detailed analytics</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block select-plan-btn" data-plan="premium">Get Started</a>
+                </div>
+                <div class="pricing-card" data-plan="familyplus" data-monthly="22.50">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Family Plus</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount" id="familyplusPrice">$22.50</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <div class="price-total" id="familyplusTotal">Total: $22.50</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Everything in Premium</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Custom rewards</li>
+                        <li>✓ Advanced analytics</li>
+                        <li>✓ Calendar integration</li>
+                        <li>✓ Family coaching</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block select-plan-btn" data-plan="familyplus">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schools Section -->
+    <section id="schools" class="schools">
+        <div class="container">
+            <div class="schools-content">
+                <div class="schools-text">
+                    <h2 class="section-title">Perfect for Schools</h2>
+                    <p class="section-description">
+                        Deploy FamilyTask across your entire school or district. Help students build 
+                        better routines while providing teachers and administrators with powerful 
+                        analytics and insights.
+                    </p>
+                    <ul class="schools-features">
+                        <li>✓ School-wide deployment</li>
+                        <li>✓ Teacher dashboard</li>
+                        <li>✓ Student progress tracking</li>
+                        <li>✓ Custom challenges</li>
+                        <li>✓ Data analytics</li>
+                        <li>✓ Compliance ready</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Contact Sales</a>
+                </div>
+                <div class="schools-image">
+                    <div class="dashboard-preview">
+                        <div class="dashboard-header">School Dashboard</div>
+                        <div class="dashboard-stats">
+                            <div class="dashboard-stat">
+                                <div class="stat-label">Active Students</div>
+                                <div class="stat-value">1,234</div>
+                            </div>
+                            <div class="dashboard-stat">
+                                <div class="stat-label">Tasks Completed</div>
+                                <div class="stat-value">45,678</div>
+                            </div>
+                            <div class="dashboard-stat">
+                                <div class="stat-label">Engagement Rate</div>
+                                <div class="stat-value">87%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Families Are Saying</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"FamilyTask has completely transformed our morning routine. The kids actually look forward to completing their tasks!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩</div>
+                        <div class="author-info">
+                            <div class="author-name">Sarah Johnson</div>
+                            <div class="author-role">Mother of 3</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Screen time has decreased by 40% since we started using FamilyTask. The gamification keeps everyone engaged."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨</div>
+                        <div class="author-info">
+                            <div class="author-name">Michael Chen</div>
+                            <div class="author-role">Father of 2</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"As a teacher, I love seeing my students develop better habits. The school dashboard is incredibly insightful."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩‍🏫</div>
+                        <div class="author-info">
+                            <div class="author-name">Emily Rodriguez</div>
+                            <div class="author-role">Elementary Teacher</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Review Section - Animated Showcase -->
+    <section class="video-review">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">See FamilyTask in Action</h2>
+                <p class="section-description">Watch how families use FamilyTask to build better routines</p>
+            </div>
+            <div class="video-container">
+                <div class="animated-showcase" id="animatedShowcase">
+                    <!-- All video scenes remain the same -->
+                    <!-- Scene 1: Hero/Welcome -->
+                    <div class="showcase-scene active" data-scene="1">
+                        <div class="scene-content">
+                            <div class="app-mockup">
+                                <div class="mockup-screen">
+                                    <div class="app-header-mock">🎯 FamilyTask</div>
+                                    <div class="welcome-message">
+                                        <h3>Welcome to FamilyTask!</h3>
+                                        <p>Build better family routines together</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="scene-text">
+                                <h3>Transform Your Family Routine</h3>
+                                <p>Gamified task management for the whole family</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scene 2: Task Management -->
+                    <div class="showcase-scene" data-scene="2">
+                        <div class="scene-content">
+                            <div class="app-mockup">
+                                <div class="mockup-screen">
+                                    <div class="app-header-mock">My Tasks</div>
+                                    <div class="task-list-mock">
+                                        <div class="task-item-mock">
+                                            <span class="task-icon-mock">🧹</span>
+                                            <div class="task-info-mock">
+                                                <div class="task-title-mock">Clean Your Room</div>
+                                                <div class="task-xp-mock">+50 XP</div>
+                                            </div>
+                                            <div class="task-check-mock">✓</div>
+                                        </div>
+                                        <div class="task-item-mock completed">
+                                            <span class="task-icon-mock">📚</span>
+                                            <div class="task-info-mock">
+                                                <div class="task-title-mock">Read for 20 min</div>
+                                                <div class="task-xp-mock">+75 XP</div>
+                                            </div>
+                                            <div class="task-check-mock">✓</div>
+                                        </div>
+                                        <div class="task-item-mock">
+                                            <span class="task-icon-mock">🏃</span>
+                                            <div class="task-info-mock">
+                                                <div class="task-title-mock">Exercise</div>
+                                                <div class="task-xp-mock">+100 XP</div>
+                                            </div>
+                                            <div class="task-check-mock">○</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="scene-text">
+                                <h3>Gamified Task Management</h3>
+                                <p>Turn chores into quests with XP rewards and achievements</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scene 3: Family Leaderboard -->
+                    <div class="showcase-scene" data-scene="3">
+                        <div class="scene-content">
+                            <div class="app-mockup">
+                                <div class="mockup-screen">
+                                    <div class="app-header-mock">Family Leaderboard</div>
+                                    <div class="leaderboard-mock">
+                                        <div class="leader-item-mock rank-1">
+                                            <span class="rank-mock">1</span>
+                                            <span class="avatar-mock">👩</span>
+                                            <div class="leader-info-mock">
+                                                <div class="leader-name-mock">Mom</div>
+                                                <div class="leader-xp-mock">2,500 XP</div>
+                                            </div>
+                                        </div>
+                                        <div class="leader-item-mock rank-2">
+                                            <span class="rank-mock">2</span>
+                                            <span class="avatar-mock">👧</span>
+                                            <div class="leader-info-mock">
+                                                <div class="leader-name-mock">Emma</div>
+                                                <div class="leader-xp-mock">1,800 XP</div>
+                                            </div>
+                                        </div>
+                                        <div class="leader-item-mock rank-3">
+                                            <span class="rank-mock">3</span>
+                                            <span class="avatar-mock">👦</span>
+                                            <div class="leader-info-mock">
+                                                <div class="leader-name-mock">Lucas</div>
+                                                <div class="leader-xp-mock">1,500 XP</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="scene-text">
+                                <h3>Family Competition</h3>
+                                <p>Friendly competition keeps everyone motivated</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scene 4: Rewards & Badges -->
+                    <div class="showcase-scene" data-scene="4">
+                        <div class="scene-content">
+                            <div class="app-mockup">
+                                <div class="mockup-screen">
+                                    <div class="app-header-mock">Rewards</div>
+                                    <div class="rewards-mock">
+                                        <div class="level-display-mock">
+                                            <div class="level-text-mock">Level 5</div>
+                                            <div class="xp-bar-mock">
+                                                <div class="xp-fill-mock" style="width: 65%"></div>
+                                            </div>
+                                            <div class="xp-info-mock">1,250 / 2,000 XP</div>
+                                        </div>
+                                        <div class="badges-grid-mock">
+                                            <div class="badge-mock earned">⭐</div>
+                                            <div class="badge-mock earned">🔥</div>
+                                            <div class="badge-mock earned">🏆</div>
+                                            <div class="badge-mock">💎</div>
+                                            <div class="badge-mock earned">❤️</div>
+                                            <div class="badge-mock">📚</div>
+                                        </div>
+                                        <div class="streak-mock">🔥 7 Day Streak!</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="scene-text">
+                                <h3>Earn Rewards & Badges</h3>
+                                <p>Level up, unlock achievements, and build streaks</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scene 5: Daily Routines -->
+                    <div class="showcase-scene" data-scene="5">
+                        <div class="scene-content">
+                            <div class="app-mockup">
+                                <div class="mockup-screen">
+                                    <div class="app-header-mock">Daily Routines</div>
+                                    <div class="routines-mock">
+                                        <div class="routine-card-mock morning">
+                                            <div class="routine-icon-mock">🌅</div>
+                                            <div class="routine-info-mock">
+                                                <div class="routine-title-mock">Morning</div>
+                                                <div class="routine-tasks-mock">3 tasks</div>
+                                            </div>
+                                        </div>
+                                        <div class="routine-card-mock afternoon">
+                                            <div class="routine-icon-mock">☀️</div>
+                                            <div class="routine-info-mock">
+                                                <div class="routine-title-mock">Afternoon</div>
+                                                <div class="routine-tasks-mock">2 tasks</div>
+                                            </div>
+                                        </div>
+                                        <div class="routine-card-mock evening">
+                                            <div class="routine-icon-mock">🌙</div>
+                                            <div class="routine-info-mock">
+                                                <div class="routine-title-mock">Evening</div>
+                                                <div class="routine-tasks-mock">4 tasks</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="scene-text">
+                                <h3>Build Daily Routines</h3>
+                                <p>Create consistent habits for morning, afternoon, and evening</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scene 6: Screen Time Control -->
+                    <div class="showcase-scene" data-scene="6">
+                        <div class="scene-content">
+                            <div class="app-mockup">
+                                <div class="mockup-screen">
+                                    <div class="app-header-mock">Screen Time Challenge</div>
+                                    <div class="challenge-mock">
+                                        <div class="challenge-icon-mock">⏱️</div>
+                                        <div class="challenge-title-mock">Screen-Free Weekend</div>
+                                        <div class="challenge-progress-mock">
+                                            <div class="progress-bar-mock">
+                                                <div class="progress-fill-mock" style="width: 60%"></div>
+                                            </div>
+                                            <div class="progress-text-mock">60% Complete</div>
+                                        </div>
+                                        <div class="challenge-reward-mock">Reward: 500 XP</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="scene-text">
+                                <h3>Reduce Screen Time</h3>
+                                <p>Engaging challenges help families spend less time on devices</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scene 7: Final CTA -->
+                    <div class="showcase-scene" data-scene="7">
+                        <div class="scene-content">
+                            <div class="app-mockup">
+                                <div class="mockup-screen">
+                                    <div class="final-cta-mock">
+                                        <div class="cta-icon-mock">🎯</div>
+                                        <h3>Ready to Start?</h3>
+                                        <p>Join thousands of happy families</p>
+                                        <div class="cta-stats-mock">
+                                            <div class="cta-stat-mock">
+                                                <div class="cta-number-mock">10K+</div>
+                                                <div class="cta-label-mock">Families</div>
+                                            </div>
+                                            <div class="cta-stat-mock">
+                                                <div class="cta-number-mock">50K+</div>
+                                                <div class="cta-label-mock">Tasks</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="scene-text">
+                                <h3>Start Your Journey Today</h3>
+                                <p>Download FamilyTask and transform your family routine</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video Controls -->
+                    <div class="showcase-controls">
+                        <button class="control-btn" id="playPauseBtn">
+                            <span class="play-icon">▶</span>
+                            <span class="pause-icon" style="display: none;">⏸</span>
+                        </button>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" id="showcaseProgress">
+                                <div class="progress-fill" id="progressFill"></div>
+                            </div>
+                            <div class="time-display">
+                                <span id="currentTime">0:00</span> / <span id="totalTime">0:30</span>
+                            </div>
+                        </div>
+                        <button class="control-btn" id="replayBtn">↻</button>
+                    </div>
+                </div>
+                <p class="video-note">30-second animated overview of FamilyTask features and benefits</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Transform Your Family Routine?</h2>
+                <p class="cta-description">Join thousands of families building better habits together</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary btn-large">
+                        <span>Download Now</span>
+                        <span class="btn-icon">📱</span>
+                    </a>
+                    <a href="#pricing" class="btn btn-secondary btn-large">View Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <span class="logo-icon">🎯</span>
+                        <span class="logo-text">FamilyTask</span>
+                    </div>
+                    <p class="footer-description">Building stronger families, one task at a time.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Product</h4>
+                    <ul class="footer-links">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#schools">For Schools</a></li>
+                        <li><a href="#">Download</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">GDPR</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FamilyTask. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sign In Modal -->
+    <div id="signInModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Sign In to FamilyTask</h2>
+            <form id="signInForm">
+                <div class="form-group">
+                    <label for="signInEmail">Email Address</label>
+                    <input type="email" id="signInEmail" name="email" required placeholder="your@email.com">
+                    <div class="saved-emails" id="savedEmails"></div>
+                </div>
+                <div class="form-group">
+                    <label for="signInPassword">Password</label>
+                    <input type="password" id="signInPassword" name="password" required placeholder="Enter your password">
+                </div>
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" id="rememberMe" name="rememberMe">
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" class="forgot-password">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+                <p class="form-footer">
+                    Don't have an account? <a href="#" id="switchToSignUp">Sign up</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div id="signUpModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Create Your FamilyTask Account</h2>
+            <form id="signUpForm">
+                <div class="form-step active" data-step="1">
+                    <h3>Account Information</h3>
+                    <div class="form-group">
+                        <label for="signUpName">Full Name</label>
+                        <input type="text" id="signUpName" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="signUpEmail">Email Address</label>
+                        <input type="email" id="signUpEmail" name="email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="signUpPassword">Password</label>
+                        <input type="password" id="signUpPassword" name="password" required placeholder="Create a strong password" minlength="8">
+                        <small>Must be at least 8 characters</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Confirm your password">
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                            <span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></span>
+                        </label>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-block" id="nextStep1">Next: Family Setup</button>
+                </div>
+
+                <div class="form-step" data-step="2">
+                    <h3>Family Information</h3>
+                    <div class="form-group">
+                        <label for="userRole">I am a:</label>
+                        <select id="userRole" name="role" required>
+                            <option value="">Select role</option>
+                            <option value="parent" selected>Parent</option>
+                            <option value="guardian">Guardian</option>
+                            <option value="caregiver">Caregiver</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="childrenCount">How many children do you have?</label>
+                        <input type="number" id="childrenCount" name="childrenCount" min="1" max="10" value="1" required>
+                    </div>
+                    <div id="childrenDetails" class="children-details">
+                        <!-- Dynamic children forms will be added here -->
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline" id="backStep1">Back</button>
+                        <button type="button" class="btn btn-primary" id="nextStep2">Next: Email Verification</button>
+                    </div>
+                </div>
+
+                <div class="form-step" data-step="3">
+                    <h3>Email Verification</h3>
+                    <div class="verification-info">
+                        <div class="verification-icon">📧</div>
+                        <p>We've sent a verification email to <strong id="verificationEmail"></strong></p>
+                        <p class="verification-note">Please check your inbox and click the verification link to activate your account.</p>
+                    </div>
+                    <div class="form-group">
+                        <label for="verificationCode">Verification Code (Optional)</label>
+                        <input type="text" id="verificationCode" name="verificationCode" placeholder="Enter code from email">
+                        <button type="button" class="btn btn-outline btn-small" id="resendCode">Resend Code</button>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-outline" id="backStep2">Back</button>
+                        <button type="submit" class="btn btn-primary" id="verifyAndComplete">Verify & Complete</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Account Page (shown after login) -->
+    <div id="accountPage" class="account-page" style="display: none;">
+        <div class="container">
+            <div class="account-header">
+                <h1>Welcome to FamilyTask!</h1>
+                <button class="btn btn-outline" id="logoutBtn">Sign Out</button>
+            </div>
+            <div class="account-content">
+                <div class="account-sidebar">
+                    <div class="account-profile">
+                        <div class="profile-avatar">👤</div>
+                        <h3 id="userName">User Name</h3>
+                        <p id="userEmail">user@email.com</p>
+                    </div>
+                    <nav class="account-nav">
+                        <a href="#" class="nav-item active" data-section="overview">Overview</a>
+                        <a href="#" class="nav-item" data-section="family">My Family</a>
+                        <a href="#" class="nav-item" data-section="subscription">Subscription</a>
+                        <a href="#" class="nav-item" data-section="settings">Settings</a>
+                    </nav>
+                </div>
+                <div class="account-main">
+                    <div class="account-section active" id="overviewSection">
+                        <h2>Account Overview</h2>
+                        <div class="overview-stats">
+                            <div class="stat-card">
+                                <h3>Family Members</h3>
+                                <p class="stat-value" id="familyMembersCount">0</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>Active Tasks</h3>
+                                <p class="stat-value" id="activeTasksCount">0</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>Subscription</h3>
+                                <p class="stat-value" id="subscriptionPlan">Free</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="account-section" id="familySection">
+                        <h2>My Family</h2>
+                        <div id="familyList"></div>
+                    </div>
+                    <div class="account-section" id="subscriptionSection">
+                        <h2>Subscription</h2>
+                        <div class="subscription-info">
+                            <p>Manage your subscription and payment methods</p>
+                        </div>
+                    </div>
+                    <div class="account-section" id="settingsSection">
+                        <h2>Settings</h2>
+                        <div class="settings-content">
+                            <h3>Account Settings</h3>
+                            <p>Update your account information and preferences</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Feature Popup Modal -->
+    <div id="featurePopup" class="feature-popup">
+        <div class="feature-popup-content">
+            <span class="close-feature-popup">&times;</span>
+            <div class="feature-popup-icon" id="popupIcon"></div>
+            <h3 id="popupTitle"></h3>
+            <div id="popupContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
